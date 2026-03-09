@@ -1,0 +1,4 @@
+Hola
+Si esto no fuera un archivo
+Podria ejecutar comandos en Ubuntu ;)
+# shutdown -h now
